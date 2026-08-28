@@ -1,8 +1,9 @@
 ---
-title: 'Hello, world!'
-excerpt: 'Hello, world! This is my first post on my built-in blog using markdown.'
+title: Hello, world!
+excerpt: Hello, world! This is my first post on my built-in blog using markdown.
 date: 2020-08-12
-tags: ['misc.']
+tags:
+  - misc
 ---
 
 Hello, world!
