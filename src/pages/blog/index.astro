@@ -2,10 +2,11 @@
 import { getCollection } from 'astro:content';
 import Layout from '../../layouts/Layout.astro';
 import { fetchMediumPosts } from '../../lib/medium';
+import { getPublishedPosts } from '../../lib/blog';
 
 // Fetch both sources in parallel
 const [localPosts, mediumPosts] = await Promise.all([
-	getCollection('blog'),
+	getPublishedPosts(),
 	fetchMediumPosts(),
 ]);
 
